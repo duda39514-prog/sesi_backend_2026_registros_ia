@@ -21,4 +21,4 @@ Um pesquisador da Faculdade de Jauariúna precisa de um banco de dados de regist
 4. Testar as rotas: Utilize ferramentas como Postman, Insomnia ou Thunder Client para validar os endpoints de usuários (/usuarios/listar, /usuarios/cadastrar, etc.) e consumo (/consumo/listar, /consumo/cadastrar).
 
 ## Testes: 
-![prints](./
+![prints](./Captura_de_tela_2026-11-26_144925.png)
